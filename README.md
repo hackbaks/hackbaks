@@ -32,7 +32,7 @@ I enjoy transforming complex requirements into practical software solutions, fro
 - ⚙️ **Backend Development:** Jakarta EE, Java EE, REST APIs
 - 🏗️ **Architecture:** Enterprise Applications, Layered Architecture
 - 🗄️ **Databases:** PostgreSQL, MySQL
-- 🌐 **Additional Technologies:** PHP, JavaScript, React
+- 🌐 **Additional Technologies:** PHP, JavaScript, React, Python
 - 🔐 **Interests:** Software Security, Application Architecture and System Design
 - 🌍 **Open to:** International opportunities and remote positions
 
